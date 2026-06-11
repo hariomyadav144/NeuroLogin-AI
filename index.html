@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeuroLogin AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<canvas id="network"></canvas>
+<div class="particles"></div>
+
+<div class="container">
+
+<div class="robot-section">
+
+<div class="robot">
+
+<div class="eye left-eye"></div>
+<div class="eye right-eye"></div>
+
+<div class="mouth"></div>
+
+</div>
+
+<h2 id="status">Welcome Hariom</h2>
+<p id="typing"></p>
+</div>
+
+<div class="login-card">
+
+<h1>NeuroLogin AI</h1>
+
+<input type="text" id="username" placeholder="Enter Username">
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="login()">Authenticate</button>
+
+<button id="voice-btn">
+🎤 Voice Login
+</button>
+
+<div class="ai-panel">
+    <h3>AI Status</h3>
+    <p id="ai-status">System Ready</p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
